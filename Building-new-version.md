@@ -6,6 +6,8 @@
 
 3. Build and publish to npmjs.com
 
+   Ensure you are running npm v14
+
 ```
 npm run package
 npm publish ./dist/libs/ngx-videogular 
